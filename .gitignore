@@ -1,0 +1,9 @@
+# Note: Do not upload the massive dataset or Python environments
+dataset anemia/
+fine_tuned_vit_model/
+.venv/
+__pycache__/
+.env
+*.pkl
+node_modules/
+.expo/

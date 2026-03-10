@@ -1,0 +1,60 @@
+{
+  "india_cols": [
+    "Number",
+    "Hgb",
+    "Gender",
+    "Age",
+    "Note"
+  ],
+  "india_head": [
+    {
+      "Number": 1,
+      "Hgb": 12.2,
+      "Gender": "M",
+      "Age": 29,
+      "Note": NaN
+    },
+    {
+      "Number": 2,
+      "Hgb": 8.0,
+      "Gender": "F",
+      "Age": 36,
+      "Note": NaN
+    }
+  ],
+  "italy_cols": [
+    "Number",
+    "Hgb",
+    "Gender",
+    "Age",
+    "Note",
+    "Unnamed: 5",
+    "Unnamed: 6",
+    "Unnamed: 7",
+    "Unnamed: 8"
+  ],
+  "italy_head": [
+    {
+      "Number": 1,
+      "Hgb": 9.3,
+      "Gender": "F",
+      "Age": 82,
+      "Note": "Forniceal conjunctiva not visible",
+      "Unnamed: 5": NaN,
+      "Unnamed: 6": NaN,
+      "Unnamed: 7": NaN,
+      "Unnamed: 8": NaN
+    },
+    {
+      "Number": 2,
+      "Hgb": 10.2,
+      "Gender": "F",
+      "Age": 77,
+      "Note": "da segmentare la forniceale ",
+      "Unnamed: 5": NaN,
+      "Unnamed: 6": NaN,
+      "Unnamed: 7": NaN,
+      "Unnamed: 8": "Segmentato da Michele"
+    }
+  ]
+}
