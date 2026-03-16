@@ -1,0 +1,8 @@
+{
+    "total_files": 94,
+    "clean_rois": 94,
+    "augmented_rois": 658,
+    "anemic_count": 55,
+    "non_anemic_count": 39,
+    "anemic_ratio": 0.5851063829787234
+}
