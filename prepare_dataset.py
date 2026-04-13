@@ -107,14 +107,12 @@ def align_mask(image, mask):
 
 def apply_roi_processing(image, mask):
     """Extract ROI and process according to guide."""
-    print(f"DEBUG: image shape: {image.shape}, mask shape: {mask.shape}", flush=True)
     # Ensure mask and image have same resolution
     if image.shape[:2] != mask.shape[:2]:
         mask = cv2.resize(mask, (image.shape[1], image.shape[0]), interpolation=cv2.INTER_NEAREST)
 
     # Mask alignment
     mask = align_mask(image, mask)
-    print(f"DEBUG: after alignment mask shape: {mask.shape}", flush=True)
     
     # Mask area validation
     total_area = image.shape[0] * image.shape[1]

@@ -1,9 +1,18 @@
 # Note: Do not upload the massive dataset or Python environments
-dataset anemia/
-fine_tuned_vit_model/
-.venv/
-__pycache__/
-.env
-*.pkl
-node_modules/
-.expo/
+anemia
+__pycache__
+color_ml_results
+dataset
+hybrid_model_results
+color_features_v2.csv
+improve.md
+prepare_dataset.md
+model.md
+guide.md
+model_upgrades.md
+dataset_final
+evaluation_results
+anemia_prediction_result.png
+best_model.pth
+improve.md
+dataset
